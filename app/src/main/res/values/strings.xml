@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lesotho House App</string>
+    <string name="welcome_title">Find Property for Rent in Lesotho</string>
+    <string name="welcome_subtitle">Search by city, suburb or village to discover available rentals.</string>
+    <string name="get_started">Get Started</string>
+    <string name="search_hint">Search for a city, suburb or village</string>
+    <string name="map">Map</string>
+    <string name="search">Search</string>
+    <string name="main_title">HomeFinder LS</string>
+    <string name="login">Login</string>
+    <string name="login_title">Login</string>
+    <string name="subtitle_bold">Houses for rental in Lesotho</string>
+    <string name="subtitle_italic">Best place to rent</string>
+    <string name="section_houses_title">Explore house types</string>
+    <string name="cd_house_image">House type image</string>
+    <string name="label_duplex">Duplex</string>
+    <string name="label_bachelor">Bachelor</string>
+</resources>
